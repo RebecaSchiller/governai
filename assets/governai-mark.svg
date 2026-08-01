@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002366"/>
+      <stop offset="100%" stop-color="#003080"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M100,16 L168,43 L168,106
+           C168,150 139,179 100,196
+           C61,179 32,150 32,106
+           L32,43 Z"
+        fill="url(#shieldGrad)"
+        stroke="#3A6DB5" stroke-width="3"/>
+
+  <line x1="100" y1="64" x2="81" y2="93" stroke="#D6E4F5" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="100" y1="64" x2="119" y2="93" stroke="#D6E4F5" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="81" y1="93" x2="119" y2="93" stroke="#D6E4F5" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="100" cy="64" r="7.5" fill="#FFFFFF"/>
+  <circle cx="81" cy="93" r="7.5" fill="#3A6DB5"/>
+  <circle cx="119" cy="93" r="7.5" fill="#3A6DB5"/>
+
+  <rect x="61" y="121" width="78" height="7.5" rx="3.75" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="61" y="139" width="78" height="7.5" rx="3.75" fill="#FFFFFF" opacity="0.72"/>
+  <rect x="61" y="157" width="49" height="7.5" rx="3.75" fill="#FFFFFF" opacity="0.5"/>
+</svg>
